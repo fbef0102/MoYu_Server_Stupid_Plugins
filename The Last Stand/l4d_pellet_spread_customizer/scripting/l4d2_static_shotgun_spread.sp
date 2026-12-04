@@ -18,9 +18,9 @@ public Plugin myinfo =
 {
 	name = "L4D2 Static Shotgun Spread",
 	author = "Jahze, Visor, A1m`, Rena, Forgetest",
-	version = "2.1-riverside",
+	version = "2.1",
 	description = "Apply circular pattern to shotgun spreads",
-	url = "https://github.com/SirPlease/L4D2-Competitive-Rework"
+	url = "https://github.com/Target5150/MoYu_Server_Stupid_Plugins"
 };
 
 public void OnPluginStart()
